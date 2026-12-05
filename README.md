@@ -4,6 +4,25 @@ This repository has been designed for use in gem5 tutorials.
 
 It has been built with the assumption users will utilize [Codespaces](https://github.com/features/codespaces) to learn gem5.
 
+## Choose a Codespace configuration
+
+Choose a development container when you [create a Codespace](https://codespaces.new/gem5bootcamp/2024).
+From the repository, open **Code → Codespaces → New with options**.
+
+- **gem5 Bootcamp (general labs)** skips the 11.6 GB GPU disk download.
+  Use it for the CPU, memory, and simulator development labs.
+- **gem5 Bootcamp (all labs)** is the default configuration and prepares
+  the GPU materials during Codespace creation.
+
+To add the GPU labs to a general-labs Codespace later, run this command
+from the repository root. The disk image expands to about 55 GB.
+
+```sh
+./.devcontainer/prepare_gpu.sh
+```
+
+## Repository layout
+
 The repository contains the following directories:
 
 * [docker](docker) :

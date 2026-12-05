@@ -1,5 +1,5 @@
 {
-    "name": "gem5 Development Container",
+    "name": "gem5 Bootcamp (all labs)",
     "image": "ghcr.io/gem5/devcontainer:bootcamp-2024",
     "hostRequirements": {
         "cpus": 4,
